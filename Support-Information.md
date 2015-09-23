@@ -1,5 +1,5 @@
 
-**Support**
+## Support
 
 * Report issues to splunk@gslab.com.
 * Hours of operations: 9 hours a day (04:30 - 13:30 UTC).
